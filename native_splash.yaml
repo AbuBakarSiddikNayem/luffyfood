@@ -1,0 +1,21 @@
+flutter_native_splash:
+  android: true
+  ios: true
+  web: false
+
+  # Light Mode (Default)
+  background_image: "lib/images/branding/Mybackgorund.png" 
+  image: lib/images/branding/MyLogo.png
+  branding: lib/images/branding/my_logo_light.png
+
+  # Dark Mode Overrides
+  background_image_dark: "lib/images/branding/background_dark.png"
+
+
+  android_12:
+    color: "#E0E0E0"
+    image: lib/images/branding/MyLogo.png
+    branding: lib/images/branding/my_logo_light.png
+    # Android 12 Dark Mode
+    color_dark: "#121212"
+    

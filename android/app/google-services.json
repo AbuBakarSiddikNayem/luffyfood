@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "255528658296",
+    "project_id": "luffyfoodapp",
+    "storage_bucket": "luffyfoodapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255528658296:android:7da9056043ce74ecb7d48d",
+        "android_client_info": {
+          "package_name": "com.example.luffyfood"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIsVg6hJ0WFad-GC9cgK1afnfVC0AFrsM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
